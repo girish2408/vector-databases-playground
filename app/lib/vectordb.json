@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Pinecone",
+    "type": "Managed SaaS",
+    "onprem": false,
+    "cost_model": "Pay-as-you-go",
+    "scalability": "High (billions)",
+    "features": ["Hybrid search", "Metadata filters", "Sharding", "Real-time updates"],
+    "best_for": ["Enterprise search", "Large-scale production", "OpenAI/GPT workflows"],
+    "notes": "Easy integration with OpenAI/GPT workflows, serverless architecture",
+    "pricing_tier": "$$$"
+  },
+  {
+    "name": "Weaviate",
+    "type": "Self-hosted / Cloud",
+    "onprem": true,
+    "cost_model": "Open-source / Managed pricing",
+    "scalability": "High (millions to billions)",
+    "features": ["Hybrid search", "GraphQL API", "Vector + scalar search", "Multi-tenancy"],
+    "best_for": ["Custom deployments", "GraphQL workflows", "Multi-tenant apps"],
+    "notes": "Open-source with managed cloud option, strong GraphQL support",
+    "pricing_tier": "$$"
+  },
+  {
+    "name": "Qdrant",
+    "type": "Self-hosted / Cloud",
+    "onprem": true,
+    "cost_model": "Open-source / Pay-as-you-go",
+    "scalability": "High (billions)",
+    "features": ["Hybrid search", "Filtering", "Payload indexing", "Distributed mode"],
+    "best_for": ["High-performance apps", "Filter-heavy workloads", "On-premise needs"],
+    "notes": "Rust-based, very fast, excellent filtering capabilities",
+    "pricing_tier": "$$"
+  },
+  {
+    "name": "Milvus",
+    "type": "Self-hosted / Cloud",
+    "onprem": true,
+    "cost_model": "Open-source / Managed pricing",
+    "scalability": "Very High (trillions)",
+    "features": ["Hybrid search", "Distributed architecture", "GPU acceleration", "Time-travel queries"],
+    "best_for": ["Massive scale", "ML/AI pipelines", "Enterprise deployments"],
+    "notes": "Designed for billion+ vector scale, strong ML ecosystem integration",
+    "pricing_tier": "$$$"
+  },
+  {
+    "name": "pgvector",
+    "type": "PostgreSQL Extension",
+    "onprem": true,
+    "cost_model": "PostgreSQL hosting costs",
+    "scalability": "Medium-High (millions)",
+    "features": ["SQL queries", "ACID transactions", "Metadata filtering", "Full-text search"],
+    "best_for": ["PostgreSQL users", "Transaction-heavy apps", "Existing SQL infrastructure"],
+    "notes": "PostgreSQL extension, integrates seamlessly with existing SQL workflows",
+    "pricing_tier": "$"
+  },
+  {
+    "name": "Elasticsearch/OpenSearch",
+    "type": "Self-hosted / Cloud",
+    "onprem": true,
+    "cost_model": "Open-source / Managed pricing",
+    "scalability": "Very High (billions)",
+    "features": ["Hybrid search", "Full-text search", "Analytics", "Real-time search"],
+    "best_for": ["Search-first apps", "Analytics workloads", "Log analysis"],
+    "notes": "Mature search platform with vector capabilities, strong ecosystem",
+    "pricing_tier": "$$$"
+  },
+  {
+    "name": "Chroma",
+    "type": "Self-hosted / Cloud",
+    "onprem": true,
+    "cost_model": "Open-source / Managed pricing",
+    "scalability": "Medium (millions)",
+    "features": ["Simple API", "Metadata filtering", "Lightweight", "Python-first"],
+    "best_for": ["Prototyping", "Small to medium apps", "Python developers"],
+    "notes": "Easy to use, great for getting started, Python-native",
+    "pricing_tier": "$"
+  }
+]
+

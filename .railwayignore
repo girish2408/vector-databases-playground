@@ -1,0 +1,13 @@
+# Railway ignore file
+# Files and directories to exclude from deployment
+
+node_modules/
+.next/
+out/
+.env*.local
+*.log
+.DS_Store
+.git/
+.vscode/
+.idea/
+

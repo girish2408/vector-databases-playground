@@ -1,0 +1,43 @@
+[
+  {
+    "name": "text-embedding-ada-002",
+    "provider": "OpenAI",
+    "dims": 1536,
+    "max_input": 8191,
+    "cost_per_1m_tokens": 0.1,
+    "notes": "Most popular, good balance of cost and quality"
+  },
+  {
+    "name": "text-embedding-3-small",
+    "provider": "OpenAI",
+    "dims": 1536,
+    "max_input": 8191,
+    "cost_per_1m_tokens": 0.02,
+    "notes": "Newer model, lower cost, similar quality to ada-002"
+  },
+  {
+    "name": "text-embedding-3-large",
+    "provider": "OpenAI",
+    "dims": 3072,
+    "max_input": 8191,
+    "cost_per_1m_tokens": 0.13,
+    "notes": "Higher dimensions, better quality, higher cost"
+  },
+  {
+    "name": "text-embedding-004",
+    "provider": "Google",
+    "dims": 768,
+    "max_input": 2048,
+    "cost_per_1m_tokens": 0.0001,
+    "notes": "Gemini embedding model, very low cost"
+  },
+  {
+    "name": "embedding-001",
+    "provider": "Google",
+    "dims": 768,
+    "max_input": 2048,
+    "cost_per_1m_tokens": 0.0001,
+    "notes": "Google's embedding model for Gemini"
+  }
+]
+
